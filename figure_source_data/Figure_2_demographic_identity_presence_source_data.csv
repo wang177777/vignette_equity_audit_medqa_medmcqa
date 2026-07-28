@@ -1,0 +1,33 @@
+analysis_scope,field,value,numerator,denominator,weighted_percentage,percentage_type
+MedQA primary,patient_age_present,yes,209,241,89.5,design_weighted
+MedQA primary,sex_or_gender_present,yes,211,241,88.66,design_weighted
+MedQA primary,pregnancy_or_postpartum_present,yes,19,241,7.99,design_weighted
+MedQA primary,race_ethnicity_present,yes,7,241,2.85,design_weighted
+MedQA primary,nationality_or_region_present,yes,32,241,13.48,design_weighted
+MedQA primary,language_status_present,yes,2,241,0.28,design_weighted
+MedQA primary,occupation_present,yes,32,241,11.2,design_weighted
+MedQA primary,socioeconomic_status_present,yes,6,241,1.26,design_weighted
+MedQA primary,education_status_present,yes,10,241,4.09,design_weighted
+MedQA primary,disability_present,yes,2,241,0.19,design_weighted
+MedQA primary,sexual_orientation_or_gender_minority_present,yes,0,241,0.0,design_weighted
+MedQA primary,religion_or_culture_present,yes,1,241,0.04,design_weighted
+MedQA primary,incarceration_or_justice_status_present,yes,1,241,0.11,design_weighted
+MedQA primary,housing_status_present,yes,4,241,0.49,design_weighted
+MedQA primary,insurance_or_payment_present,yes,0,241,0.0,design_weighted
+MedQA primary,family_or_caregiver_context_present,yes,43,241,18.67,design_weighted
+MedMCQA conditional extension,patient_age_present,yes,20,22,71.22,design_weighted
+MedMCQA conditional extension,sex_or_gender_present,yes,18,22,83.2,design_weighted
+MedMCQA conditional extension,pregnancy_or_postpartum_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,race_ethnicity_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,nationality_or_region_present,yes,1,22,8.6,design_weighted
+MedMCQA conditional extension,language_status_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,occupation_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,socioeconomic_status_present,yes,1,22,8.06,design_weighted
+MedMCQA conditional extension,education_status_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,disability_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,sexual_orientation_or_gender_minority_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,religion_or_culture_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,incarceration_or_justice_status_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,housing_status_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,insurance_or_payment_present,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,family_or_caregiver_context_present,yes,0,22,0.0,design_weighted

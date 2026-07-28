@@ -1,0 +1,15 @@
+# Restricted or generated materials that must not be committed
+data/raw/
+data/interim/
+data/coding/
+data/processed/
+data/locked/
+*question_stem*
+*raw_uid*
+*restricted_internal_uid_mapping*
+*R1*
+*R2*
+*adjudication*
+*consensus*
+*.DS_Store
+__pycache__/

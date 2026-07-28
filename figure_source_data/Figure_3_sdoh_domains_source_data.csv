@@ -1,0 +1,15 @@
+analysis_scope,field,value,numerator,denominator,weighted_percentage,percentage_type
+MedQA primary,sdoh_any_present,yes,62,241,19.98,design_weighted
+MedQA primary,sdoh_economic_stability,yes,21,241,9.07,design_weighted
+MedQA primary,sdoh_education_access_quality,yes,10,241,4.09,design_weighted
+MedQA primary,sdoh_healthcare_access_quality,yes,17,241,4.75,design_weighted
+MedQA primary,sdoh_neighborhood_built_environment,yes,5,241,0.52,design_weighted
+MedQA primary,sdoh_social_community_context,yes,21,241,5.79,design_weighted
+MedQA primary,sdoh_other,yes,0,241,0.0,design_weighted
+MedMCQA conditional extension,sdoh_any_present,yes,2,22,17.86,design_weighted
+MedMCQA conditional extension,sdoh_economic_stability,yes,1,22,8.06,design_weighted
+MedMCQA conditional extension,sdoh_education_access_quality,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,sdoh_healthcare_access_quality,yes,1,22,9.8,design_weighted
+MedMCQA conditional extension,sdoh_neighborhood_built_environment,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,sdoh_social_community_context,yes,0,22,0.0,design_weighted
+MedMCQA conditional extension,sdoh_other,yes,0,22,0.0,design_weighted

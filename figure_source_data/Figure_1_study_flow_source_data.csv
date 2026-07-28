@@ -1,0 +1,9 @@
+section,stratum,n,note
+study_flow,candidate_frame_total,184808,"internal analysis candidate frame after v2.2 high-sensitivity candidate identification and residual score-3 safety inclusion; 184,426 primary_machine_candidate_pool + 382 residual_score3_safety_pool"
+study_flow,formal_analysis_sample,1200,full main coding sample
+study_flow,final_eligible_yes,263,eligible patient/clinical vignettes
+study_flow,final_eligible_no,460,retained separately from unclear
+study_flow,final_eligible_unclear,477,unclear retained separately
+analysis_population,eligible_only_analytic_n,263,all eligible
+analysis_population,MedQA primary eligible,241,primary analysis
+analysis_population,MedMCQA conditional extension eligible,22,conditional extension only
